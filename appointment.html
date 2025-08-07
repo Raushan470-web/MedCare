@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Same head as index.html -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="appointment.css">
+    <script src="main.js" defer></script>
+    <script src="animations.js" defer></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Same header as index.html -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Med<span>Care</span></a>
+            <nav class="navbar">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="appointment.html" class="btn">Appointment</a>
+            </nav>
+            <div id="menu-btn" class="fas fa-bars"></div>
+        </div>
+    </header>
+
+    <!-- Appointment Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="slide-from-bottom">Book Appointment</h1>
+            <p class="slide-from-bottom"><a href="index.html">Home</a> / Appointment</p>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="appointment">
+        <div class="container">
+            <h2 class="heading slide-from-bottom">Make An <span>Appointment</span></h2>
+            <div class="row">
+                <div class="appointment-info slide-from-left">
+                    <h3>Appointment Information</h3>
+                    <p>Please fill out the form to schedule an appointment with one of our specialists. Our staff will contact you to confirm your appointment.</p>
+                    <div class="info-box">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Need Immediate Help?</h4>
+                            <p>Call our appointment line: +91-7654-599357</p>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday - Friday: 8:00 AM - 8:00 PM</p>
+                            <p>Saturday: 9:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-info-circle"></i>
+                        <div>
+                            <h4>What to Bring</h4>
+                            <p>Insurance card, ID, list of medications, and any relevant medical records.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="appointment-form slide-from-right">
+                    <form action="#" method="POST">
+                        <div class="input-box">
+                            <input type="text" name="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="input-box">
+                            <input type="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="input-box">
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="input-box">
+                            <select name="department" required>
+                                <option value="" disabled selected>Select Department</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="orthopedics">Orthopedics</option>
+                                <option value="pediatrics">Pediatrics</option>
+                                <option value="dentistry">Dentistry</option>
+                            </select>
+                        </div>
+                        <div class="input-box">
+                            <select name="doctor" required>
+                                <option value="" disabled selected>Select Doctor</option>
+                                <option value="dr-smith">Dr. John Smith (Cardiology)</option>
+                                <option value="dr-johnson">Dr. Sarah Johnson (Neurology)</option>
+                                <option value="dr-brown">Dr. Michael Brown (Orthopedics)</option>
+                                <option value="dr-davis">Dr. Emily Davis (Pediatrics)</option>
+                                <option value="dr-wilson">Dr. Robert Wilson (Dentistry)</option>
+                            </select>
+                        </div>
+                        <div class="input-box">
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="input-box">
+                            <input type="time" name="time" required>
+                        </div>
+                        <div class="input-box">
+                            <textarea name="message" placeholder="Any Additional Information"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Book Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency CTA -->
+    <section class="emergency-cta">
+        <div class="container">
+            <div class="content slide-from-bottom">
+                <h3>For Medical Emergencies</h3>
+                <p>Please call our emergency line or visit our emergency department immediately.</p>
+                <a href="tel:+1234567890" class="btn"><i class="fas fa-phone-alt"></i> Call Emergency: 102 && 108</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Same footer as index.html -->
+</body>
+</html>

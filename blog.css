@@ -1,0 +1,187 @@
+/* Blog Section */
+.blog {
+    padding: 8rem 0;
+    background: var(--light);
+}
+
+.blog .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(35rem, 1fr));
+    gap: 3rem;
+}
+
+.blog .box {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+
+.blog .box .image {
+    height: 25rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.blog .box .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.blog .box:hover .image img {
+    transform: scale(1.1);
+}
+
+.blog .box .image .date {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 1.4rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    z-index: 1;
+}
+
+.blog .box .image .date span {
+    display: block;
+    line-height: 1.8;
+}
+
+.blog .box .image .date span:first-child {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.blog .box .content {
+    padding: 3rem;
+}
+
+.blog .box .content h3 {
+    font-size: 2.2rem;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+}
+
+.blog .box .content p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: var(--border);
+}
+
+.blog .box .content .btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    font-size: 1.5rem;
+}
+
+/* Newsletter Section */
+.newsletter {
+    padding: 6rem 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('../images/newsletter-bg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.newsletter .content {
+    max-width: 70rem;
+    margin: 0 auto;
+}
+
+.newsletter h3 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.newsletter p {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    line-height: 1.8;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 50rem;
+    margin: 0 auto;
+    border-radius: 5rem;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.newsletter form input {
+    flex: 1;
+    padding: 0 2rem;
+    font-size: 1.6rem;
+    color: var(--dark);
+    border: none;
+}
+
+.newsletter form input::placeholder {
+    color: var(--gray);
+}
+
+.newsletter form button {
+    padding: 0 3rem;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 1.6rem;
+    cursor: pointer;
+    border: none;
+}
+
+.newsletter form button:hover {
+    background: var(--secondary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .blog .box-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .newsletter form {
+        flex-direction: column;
+        border-radius: var(--border-radius);
+    }
+    
+    .newsletter form input,
+    .newsletter form button {
+        width: 100%;
+        border-radius: 0;
+        padding: 1.5rem;
+    }
+    
+    .newsletter form button {
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .blog .box .image {
+        height: 20rem;
+    }
+    
+    .blog .box .content {
+        padding: 2rem;
+    }
+    
+    .newsletter h3 {
+        font-size: 2.5rem;
+    }
+    
+    .newsletter p {
+        font-size: 1.6rem;
+    }
+}

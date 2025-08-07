@@ -1,0 +1,163 @@
+/* Services Section */
+.services {
+    padding: 8rem 0;
+    background: var(--white);
+}
+
+.services .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2rem;
+}
+
+.services .box {
+    padding: 3rem;
+    text-align: center;
+    background: var(--light);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 2rem;
+}
+
+.services .box i {
+    font-size: 5rem;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+}
+
+.services .box h3 {
+    font-size: 2.2rem;
+    color: var(--dark);
+    margin-bottom: 1rem;
+}
+
+.services .box p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Emergency Section */
+.emergency {
+    padding: 8rem 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/emergency-bg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--white);
+}
+
+.emergency .container {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    flex-wrap: wrap;
+}
+
+.emergency .content {
+    flex: 1 1 40rem;
+}
+
+.emergency .content h3 {
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+}
+
+.emergency .content h3 span {
+    color: var(--primary);
+}
+
+.emergency .content p {
+    font-size: 1.8rem;
+    line-height: 1.8;
+    margin-bottom: 3rem;
+}
+
+.emergency .image {
+    flex: 1 1 40rem;
+}
+
+.emergency .image img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.emergency .info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.emergency .item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    backdrop-filter: blur(5px);
+}
+
+.emergency .item i {
+    font-size: 3rem;
+    color: var(--primary);
+}
+
+.emergency .item h4 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.emergency .item p {
+    font-size: 1.6rem;
+    margin-bottom: 0;
+    color: var(--light-gray);
+}
+
+/* Animation for emergency items */
+.fade-in {
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(2rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design for Services */
+@media (max-width: 768px) {
+    .emergency .container {
+        flex-direction: column;
+    }
+    
+    .emergency .content,
+    .emergency .image {
+        flex: 1 1 100%;
+    }
+    
+    .emergency .content {
+        text-align: center;
+    }
+    
+    .emergency .item {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 450px) {
+    .services .box-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .emergency .info {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,133 @@
+/* Departments Section */
+.departments {
+    padding: 8rem 0;
+    background: var(--light);
+}
+
+.departments .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(35rem, 1fr));
+    gap: 3rem;
+}
+
+.departments .box {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+
+.departments .box .image {
+    height: 25rem;
+    overflow: hidden;
+}
+
+.departments .box .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.departments .box:hover .image img {
+    transform: scale(1.1);
+}
+
+.departments .box .content {
+    padding: 3rem;
+}
+
+.departments .box .content h3 {
+    font-size: 2.5rem;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+}
+
+.departments .box .content p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Department Stats Section */
+.department-stats {
+    padding: 6rem 0;
+    background: linear-gradient(rgba(22, 160, 133, 0.8), rgba(22, 160, 133, 0.8)), 
+                url('../images/stats-bg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+}
+
+.department-stats .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 3rem;
+}
+
+.department-stats .box {
+    padding: 3rem;
+    color: var(--white);
+}
+
+.department-stats .box i {
+    font-size: 4.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.department-stats .box h3 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.department-stats .box p {
+    font-size: 1.8rem;
+}
+
+/* Animation for stats boxes */
+.fade-in {
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(2rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .departments .box-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .department-stats .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .department-stats .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .departments .box .image {
+        height: 20rem;
+    }
+    
+    .departments .box .content {
+        padding: 2rem;
+    }
+    
+    .departments .box .content h3 {
+        font-size: 2.2rem;
+    }
+}
